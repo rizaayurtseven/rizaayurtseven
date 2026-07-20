@@ -12,6 +12,8 @@
   🔭 <b>Şu sıralar:</b> Teknofest Hava Savunma Sistemleri yarışması için <b>Tulpar</b> takımına liderlik ediyor ve <b>Yapay Zeka Destekli Tarımsal Karar Destek Sistemi</b> projem üzerinde aktif olarak çalışıyorum.
 </p>
 
+Gazi Üniversitesi Bilgisayar Mühendisliği öğrencisi olarak akademik çalışmalarımı yazılım geliştirme ve makine öğrenmesi alanlarında sürdürüyorum. Aynı zamanda backend geliştiren iş ortağımla birlikte freelance web projeleri geliştiriyor; frontend tarafında modern, performanslı ve kullanıcı odaklı deneyimler üretiyorum.
+
 ---
 
 ### 🛠️ Teknolojiler ve Araçlar
@@ -26,6 +28,12 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <br>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
 </p>
 
 ---
@@ -37,6 +45,13 @@
 | **[BATHFINDER](https://github.com/rizaayurtseven/BATHFINDER)** | Gelişmiş yol bulma algoritması simülasyonu ve görselleştirmesi. | `C++`, `Raylib` |
 | **[Proje Yönetim Sistemi](https://github.com/rizaayurtseven/projeyonetimsistemi)** | Ekiplerin görevlerini ve iş akışlarını organize edebileceği kapsayıcı bir yönetim aracı. | `Java`, `Docker` |
 | **[Hava Durumu Merkezi](https://github.com/rizaayurtseven/havadurumumerkezi)** | Kullanıcı dostu arayüzü ile anlık hava durumu verilerini sunan web uygulaması. | `JavaScript`, `HTML/CSS` |
+
+#### Güncel Projeler
+
+- **[PATHFINDER](https://github.com/rizaayurtseven/PATHFINDER)** — C++17, Raylib ve CMake ile geliştirilen, yol bulma algoritmalarını görsel olarak karşılaştıran masaüstü uygulaması.
+- **[WiFi Locition](https://github.com/rizaayurtseven/wifilocition)** — WiFi RSSI ölçümleri ve beş makine öğrenmesi algoritmasıyla iç mekân konumlandırmayı inceleyen Jupyter Notebook projesi.
+- **[Proje Yönetim Sistemi](https://github.com/rizaayurtseven/projeyonetimsistemi)** — Ekiplerin proje, görev ve iş akışlarını düzenlemesine yardımcı olan yönetim sistemi.
+- **[MoviePulse](https://github.com/rizaayurtseven/MoviePulse)** — Film içeriklerini kullanıcı dostu bir web arayüzünde sunmaya odaklanan frontend projesi.
 
 ---
 
@@ -65,3 +80,5 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
+
+- LinkedIn: [linkedin.com/in/riza-yurtseven](https://www.linkedin.com/in/riza-yurtseven/)
