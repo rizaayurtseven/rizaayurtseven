@@ -1,67 +1,38 @@
-<h1 align="center">Merhaba, Ben Rıza! 👋</h1>
+Exit code: 0
+Wall time: 0.8 seconds
+Output:
+# Merhaba, ben Rıza Ayurtseven
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi;YAGE+Topluluk+Ba%C5%9Fkan%C4%B1;Backend+%26+Yapay+Zeka+Geli%C5%9Ftiricisi;S%C3%BCrekli+%C3%96%C4%9Frenen+ve+%C3%9Creten" alt="Typing SVG" />
-  </a>
-</div>
+Gazi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Aynı zamanda ağırlıklı olarak modern web arayüzleri geliştiren freelance bir web geliştiricisiyim; projeleri backend geliştiren iş ortağımla birlikte yürütüyorum.
 
-<p align="center">
-  Gazi Üniversitesi'nde 3. sınıf Bilgisayar Mühendisliği öğrencisiyim ve Yazılım Araştırma ve Geliştirme Topluluğu'nda (YAGE) başkanlık görevini yürütüyorum. Algoritmalar tasarlamayı, karmaşık problemleri çözmeyi ve özellikle backend sistemleri ile yapay zeka alanlarında yenilikçi projeler üretmeyi seviyorum.
-  <br><br>
-  🔭 <b>Şu sıralar:</b> Teknofest Hava Savunma Sistemleri yarışması için <b>Tulpar</b> takımına liderlik ediyor ve <b>Yapay Zeka Destekli Tarımsal Karar Destek Sistemi</b> projem üzerinde aktif olarak çalışıyorum.
-</p>
+Frontend tarafında Next.js App Router, TypeScript, Tailwind CSS, Framer Motion ve GSAP ile çalışıyorum. Akademik projelerimde ise Python, scikit-learn ve makine öğrenmesi yöntemlerini kullanıyorum.
 
----
+## Teknolojiler
 
-### 🛠️ Teknolojiler ve Araçlar
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=000000)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <br>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+## Öne Çıkan Projeler
 
----
+- [Hava Durumu Merkezi](https://github.com/rizaayurtseven/havadurumumerkezi) — Hava durumu bilgilerini kullanıcı dostu bir arayüzde sunan JavaScript projesi.
+- [Proje Yönetim Sistemi](https://github.com/rizaayurtseven/projeyonetimsistemi) — Proje ve iş süreçlerini düzenlemek için geliştirilen yönetim uygulaması.
+- [PATHFINDER](https://github.com/rizaayurtseven/PATHFINDER) — C++ ile geliştirilen bir pathfinding projesi.
+- [WiFi Locition](https://github.com/rizaayurtseven/wifilocition) — WiFi RSSI ölçümlerinden iç mekân konumu belirlemeye odaklanan Jupyter Notebook projesi.
+- [MoviePulse](https://github.com/rizaayurtseven/MoviePulse) — Film odaklı bir web arayüzü projesi.
 
-### 🚀 Öne Çıkan Projelerim
+## Üzerinde Çalıştığım Akademik Projeler
 
-| Proje Adı | Açıklama | Teknolojiler |
-| :--- | :--- | :--- |
-| **[BATHFINDER](https://github.com/rizaayurtseven/BATHFINDER)** | Gelişmiş yol bulma algoritması simülasyonu ve görselleştirmesi. | `C++`, `Raylib` |
-| **[Proje Yönetim Sistemi](https://github.com/rizaayurtseven/projeyonetimsistemi)** | Ekiplerin görevlerini ve iş akışlarını organize edebileceği kapsayıcı bir yönetim aracı. | `Java`, `Docker` |
-| **[Hava Durumu Merkezi](https://github.com/rizaayurtseven/havadurumumerkezi)** | Kullanıcı dostu arayüzü ile anlık hava durumu verilerini sunan web uygulaması. | `JavaScript`, `HTML/CSS` |
+- **REKOLTE** — TÜİK, SoilGrids ve Open-Meteo verilerini ExtraTreesRegressor ile birleştiren tarımsal verim tahmini projesi. `[TODO: Repo bağlantısını ve proje README'sini ekle]`
+- **Bitirme Projesi** — Kaggle Crop Recommendation Dataset üzerinde sekiz makine öğrenmesi algoritmasını karşılaştıran çalışma. `[TODO: Repo bağlantısını ve proje README'sini ekle]`
 
----
+## İletişim
 
-### 📊 GitHub İstatistikleri
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rizaayurtseven&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Rıza'nın GitHub İstatistikleri" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizaayurtseven&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="En Çok Kullanılan Diller" width="48%" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rizaayurtseven&theme=radical&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9" alt="GitHub Streak" />
-</div>
-
----
-
-### 📫 Benimle İletişime Geç
-
-<p align="center">
-  <a href="mailto:23181617008@gazi.edu.tr">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/rizaayurtseven">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+- LinkedIn: [TODO: LinkedIn profil bağlantısını ekle]
+- E-posta: [TODO: E-posta adresini ekle]
