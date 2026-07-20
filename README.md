@@ -81,4 +81,4 @@ Gazi Üniversitesi Bilgisayar Mühendisliği öğrencisi olarak akademik çalı�
   </a>
 </p>
 
-- LinkedIn: [TODO: linkedin]
+- LinkedIn: [linkedin.com/in/riza-yurtseven](https://www.linkedin.com/in/riza-yurtseven/)
