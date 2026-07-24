@@ -42,16 +42,14 @@ Gazi Üniversitesi Bilgisayar Mühendisliği öğrencisi olarak akademik çalı�
 
 | Proje Adı | Açıklama | Teknolojiler |
 | :--- | :--- | :--- |
-| **[BATHFINDER](https://github.com/rizaayurtseven/BATHFINDER)** | Gelişmiş yol bulma algoritması simülasyonu ve görselleştirmesi. | `C++`, `Raylib` |
-| **[Proje Yönetim Sistemi](https://github.com/rizaayurtseven/projeyonetimsistemi)** | Ekiplerin görevlerini ve iş akışlarını organize edebileceği kapsayıcı bir yönetim aracı. | `Java`, `Docker` |
-| **[Hava Durumu Merkezi](https://github.com/rizaayurtseven/havadurumumerkezi)** | Kullanıcı dostu arayüzü ile anlık hava durumu verilerini sunan web uygulaması. | `JavaScript`, `HTML/CSS` |
-
-#### Güncel Projeler
-
-- **[PATHFINDER](https://github.com/rizaayurtseven/PATHFINDER)** — C++17, Raylib ve CMake ile geliştirilen, yol bulma algoritmalarını görsel olarak karşılaştıran masaüstü uygulaması.
-- **[WiFi Locition](https://github.com/rizaayurtseven/wifilocition)** — WiFi RSSI ölçümleri ve beş makine öğrenmesi algoritmasıyla iç mekân konumlandırmayı inceleyen Jupyter Notebook projesi.
-- **[Proje Yönetim Sistemi](https://github.com/rizaayurtseven/projeyonetimsistemi)** — Ekiplerin proje, görev ve iş akışlarını düzenlemesine yardımcı olan yönetim sistemi.
-- **[MoviePulse](https://github.com/rizaayurtseven/MoviePulse)** — Film içeriklerini kullanıcı dostu bir web arayüzünde sunmaya odaklanan frontend projesi.
+| **[Halı Saha Kadrosu](https://github.com/rizaayurtseven/Halisaha_kadrosu)** | Maçları, katılımcıları, takım dizilişlerini, skorları ve oyuncu değerlendirmelerini yöneten web uygulaması. | `Next.js 16`, `TypeScript`, `Supabase` |
+| **[REKOLTE](https://github.com/rizaayurtseven/REKOLTE)** | Türkiye'ye özgü iklim, toprak ve TÜİK verileriyle tarımsal verim tahmini ve ürün önerisi üreten karar destek sistemi. | `Python`, `scikit-learn`, `ExtraTreesRegressor` |
+| **[Emre Dörter Web Archive](https://github.com/rizaayurtseven/websitesi)** | Fotoğraf portfolyosu, aranabilir arşiv, görsel seçkisi ve talep yönetimi sunan kapsamlı web platformu. | `Next.js 16`, `TypeScript`, `SQLite` |
+| **[PATHFINDER](https://github.com/rizaayurtseven/PATHFINDER)** | Beş yol bulma algoritmasını görsel ve interaktif olarak karşılaştıran masaüstü uygulaması. | `C++17`, `Raylib`, `CMake` |
+| **[WiFi Locition](https://github.com/rizaayurtseven/wifilocition)** | WiFi RSSI ölçümleri ve beş makine öğrenmesi algoritmasıyla iç mekân konumlandırmayı inceleyen çalışma. | `Python`, `scikit-learn`, `Jupyter` |
+| **[Hava Durumu Merkezi](https://github.com/rizaayurtseven/havadurumumerkezi)** | Anlık ve tahmini hava durumu verilerini konum ve şehir aramasıyla sunan native Android uygulaması. | `Android`, `Java`, `Kotlin` |
+| **[MoviePulse](https://github.com/rizaayurtseven/MoviePulse)** | Film içeriklerini kullanıcı dostu ve görsel odaklı bir web arayüzünde sunan frontend projesi. | `HTML`, `CSS`, `JavaScript` |
+| **[Proje Yönetim Sistemi](https://github.com/rizaayurtseven/projeyonetimsistemi)** | Projeleri, görevleri ve iş akışlarını merkezi bir noktadan düzenlemek için geliştirilen yönetim sistemi. | `Proje yönetimi`, `İş akışı` |
 
 ---
 
