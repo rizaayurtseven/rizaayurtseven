@@ -56,8 +56,8 @@ Gazi Üniversitesi Bilgisayar Mühendisliği öğrencisi olarak akademik çalı�
 ### 📊 GitHub İstatistikleri
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rizaayurtseven&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Rıza'nın GitHub İstatistikleri" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizaayurtseven&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="En Çok Kullanılan Diller" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rizaayurtseven&theme=github_dark" alt="Rıza'nın GitHub İstatistikleri" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rizaayurtseven&theme=github_dark" alt="Repo Başına Kullanılan Diller" width="48%" />
 </div>
 
 <br>
